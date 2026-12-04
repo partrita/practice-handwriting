@@ -1,5 +1,8 @@
 # practice-handwriting
 
+[![Python 3.12+](https://img.shields.io/badge/python-3.12%2B-3776AB?logo=python&logoColor=white)](https://www.python.org/downloads/)
+[![License](https://img.shields.io/github/license/partrita/practice-handwriting.svg)](https://github.com/partrita/practice-handwriting/blob/main/LICENSE)
+
 Generate handwriting templates for practice.
 
 이 프로젝트는 파이썬을 사용하여 **모눈 종이 배경의 손글씨 연습 시트 PDF를 자동으로 생성**하는 도구입니다. 특정 텍스트 파일(들)에 있는 문구를 여러 폰트 파일(들)을 적용하여 다양한 연습 시트를 만들 수 있으며, Docker 및 GitHub Actions를 통해 PDF 생성 및 릴리스 과정을 자동화합니다.
